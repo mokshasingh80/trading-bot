@@ -1,0 +1,35 @@
+2026-04-16 00:28:12,747 - ERROR - API Secret required for private endpoints
+2026-04-16 00:30:21,407 - ERROR - API Secret required for private endpoints
+2026-04-16 00:34:56,286 - ERROR - APIError(code=-2014): API-key format invalid.
+2026-04-16 15:24:22,628 - ERROR - APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-04-16 15:28:09,659 - ERROR - APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-04-16 15:49:50,920 - ERROR - ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-04-16 15:51:05,005 - ERROR - APIError(code=0): Invalid JSON error message from Binance: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+2026-04-16 15:52:20,756 - ERROR - APIError(code=0): Invalid JSON error message from Binance: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+2026-04-16 15:54:51,672 - INFO - Order success: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-04-16 17:05:21,039 - INFO - Order response: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-04-16 17:14:37,466 - INFO - Order response: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
